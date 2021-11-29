@@ -11,4 +11,14 @@ I will implement
 * Login and Logout Functionality
 * Watchlist for crytpos  
 
+# Technologies and Technical Challenges 
+The main functionality of CryptoProj is user authentication, data visualization, as well create, read and update for cryptos.
+
+Backend
+* Express
+* MongoDB
+* Node.js
+
+Frontend
+* React 
 
